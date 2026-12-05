@@ -1,4 +1,4 @@
-/* Configuração gerada pelo editor.html — 04/12/2026, 18:06:16 */
+/* Configuração gerada pelo editor.html — 05/12/2026, 14:10:25 */
 window.CONFIG = {
   "pagina": {
     "titulo": "Sua Galega RS",
@@ -93,7 +93,7 @@ window.CONFIG = {
     },
     {
       "ativo": true,
-      "texto": "Free ",
+      "texto": "Telegram Prévias ",
       "subtexto": "Só um gostinho",
       "url": "https://t.me/+hDuDTGNECqYyODBh",
       "icone": "fa-brands fa-telegram",
